@@ -1,104 +1,101 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The personal website of Shaniz Ann Mumbua, a Computer Programming student interested in web development and cybersecurity.">
-    <title>Shaniz Ann Mumbua | Personal Website</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 700px;
-            margin: 50px auto;
-            padding: 0 20px;
-            line-height: 1.6;
-            color: #333;
-        }
-
-        h1 {
-            border-bottom: 2px solid #0366d6;
-            padding-bottom: 10px;
-        }
-
-        a {
-            color: #0366d6;
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaniz Ann Mumbua (Shann) | Full Stack Software Developer, Nairobi</title>
+<meta name="description" content="Portfolio of Shaniz Ann Mumbua, a full stack software developer in Nairobi building APIs, databases and friendly interfaces.">
+<meta property="og:title" content="Shann | Full Stack Software Developer">
+<meta property="og:description" content="I build things that work, and make the people using them feel looked after.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <header>
-        <h1>Welcome! I'm Shaniz Ann Mumbua</h1>
-        <p>Computer Programming Student | Aspiring Full-Stack Developer</p>
-    </header>
+<div id="bar"></div>
+<header class="top">
+  <a href="#home" class="logo">☾ Shann <small>✦</small></a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="https://becomingyueren.substack.com/" target="_blank" rel="noopener">Blog</a><a href="#contact">Contact</a></nav>
+  <button id="theme" class="icon" type="button">◐</button>
+</header>
 
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I'm a Computer Programming student at IYF WeCan Academy,
-                passionate about learning how technology works and how
-                it can solve real-world problems.
-            </p>
-            <p>
-                My interests include web development, backend development,
-                and cybersecurity. I'm continuously improving my
-                programming skills by learning, practising, and building projects.
-            </p>
-        </section>
+<main class="page">
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="badge"><span class="dot"></span>Open to opportunities</p>
+    <h1>Hi, I'm <span class="pink">Shann</span> 👋</h1>
+    <p class="lead">I build things that work, and make the people using them feel <em>looked after.</em></p>
+    <p class="sub-line">Full Stack Software Developer | ALX Graduate (2025)<br>Based in Nairobi, Kenya</p>
+    <div class="cta"><a class="btn primary" href="#projects">&lt;/&gt; View My Projects</a><a class="btn" href="assets/cv.pdf" download>Download CV</a></div>
+  </div>
+  <p class="script">Dream.<br>Build.<br>Grow. ♡</p>
+</section>
 
-        <section>
-            <h2>What I'm Learning</h2>
-            <ul>
-                <li>HTML5 and Semantic HTML</li>
-                <li>CSS3 and Responsive Web Design</li>
-                <li>JavaScript and DOM Manipulation</li>
-                <li>Git and GitHub</li>
-                <li>React.js</li>
-                <li>Backend Development with Node.js and Express.js</li>
-                <li>Databases and API Development</li>
-            </ul>
-        </section>
+<div class="duo">
+  <section id="about" class="panel about">
+    <div class="photo" role="img" aria-label="Photo of Shann" style="background-image:url(assets/images/shann.jpg),linear-gradient(135deg,#FF4D9D,#B794F6)"></div>
+    <div>
+      <h2>✦ About Me</h2>
+      <p>I'm Shann. I'm a full stack software developer based in Nairobi who loves building both what people see and the part they don't: the APIs, databases and logic that make everything run smoothly.</p>
+      <p>I've worked in communications, led events and volunteered in meaningful roles. That background helps me communicate clearly, stay calm under pressure and think about the real person on the other side of the screen.</p>
+      <p>I'm a team player, always learning, and I'm looking for a team where I can keep growing and build things that matter. ♥</p>
+    </div>
+  </section>
+  <section id="skills" class="panel">
+    <h2>⚙ My Skills</h2>
+    <p class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Tailwind</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>MongoDB</span><span>SQLite</span><span>Git/GitHub</span><span>Linux</span><span>Communication</span><span>Leadership</span><span>Agile</span></p>
+  </section>
+</div>
 
-        <section>
-            <h2>My Interests</h2>
-            <ul>
-                <li>Web Development</li>
-                <li>Backend Development</li>
-                <li>Cybersecurity</li>
-                <li>Building useful technology solutions</li>
-            </ul>
-        </section>
+<div class="duo wide-right">
+  <section id="experience" class="panel">
+    <h2>💼 My Experience</h2>
+    <ol class="timeline">
+      <li><h3>Front Office Administrator</h3><small>Juventud Logistics Limited (Jul 2025 – Jul 2026)</small><p>Kept operations running smoothly and supported clients.</p></li>
+      <li><h3>Events &amp; Communications Coordinator</h3><small>Deliverance Church Donholm, Volunteer (2022 – present)</small><p>Coordinated 100+ attendees at events.</p></li>
+      <li><h3>Medical Coordinator</h3><small>World Cup Roll Ball Juniors (2025)</small><p>Supported athletes and event logistics.</p></li>
+      <li><h3>ALX Software Engineering Programme</h3><small>(2025)</small><p>Built strong backend and database skills.</p></li>
+    </ol>
+  </section>
+  <section id="projects" class="panel">
+    <div class="row"><h2>💻 My Projects</h2><a class="more" href="https://github.com/Samcodex-405" target="_blank" rel="noopener">View All →</a></div>
+    <div id="grid" class="grid"></div>
+    <h3 class="road-title">🌱 Growth Roadmap</h3>
+    <ol class="road">
+      <li class="now"><b>Stage 1</b>HTML/CSS/JS<small>(Current)</small></li>
+      <li><b>Stage 2</b>React</li><li><b>Stage 3</b>Node &amp; Express</li><li><b>Stage 4</b>Database &amp; Auth</li><li><b>Stage 5</b>Deployment</li>
+    </ol>
+  </section>
+</div>
 
-        <section>
-            <h2>Links</h2>
-            <ul>
-                <li>
-                    <a href="https://github.com/Samcodex-405"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        My GitHub Profile
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/in/shaniz-mumbua/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        My LinkedIn Profile
-                    </a>
-                </li>
-            </ul>
-        </section>
-    </main>
+<section class="panel sub">
+  <div><h2>Becoming Shann</h2><p>My little corner of the internet where I write about growing up, figuring things out and becoming who I'm meant to be. Reflective, honest, a bit Gen Z, with a sprinkle of Swahili.</p></div>
+  <a class="btn primary" href="https://becomingyueren.substack.com/" target="_blank" rel="noopener">Read my latest</a>
+</section>
 
-    <footer>
-        <p>&copy; 2026 Shaniz Ann Mumbua. All rights reserved.</p>
-    </footer>
+<section id="contact" class="contact">
+  <div class="c-left">
+    <h2>✈ Let's Connect</h2>
+    <p>I'd love to hear from you! Whether it's a project, a collaboration or just a chat.</p>
+    <p class="social"><a href="https://github.com/Samcodex-405" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/shaniz-mumbua/" target="_blank" rel="noopener">LinkedIn</a><a href="https://becomingyueren.substack.com/" target="_blank" rel="noopener">Substack</a><a href="mailto:shanizannmumbua@gmail.com">Email</a></p>
+  </div>
+
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <input name="name" placeholder="Your Name" aria-label="Your name" required>
+    <input name="email" type="email" placeholder="Your Email" aria-label="Your email" required>
+    <textarea name="message" placeholder="Your Message..." aria-label="Your message" rows="4" required></textarea>
+    <button class="btn primary" type="submit">Send Message ➤</button>
+  </form>
+  <p class="script small">Build with purpose.<br>Grow with grace. ♡</p>
+</section>
+</main>
+
+<footer><span>© <span id="yr"></span> Shann. All rights reserved.</span><span>Made with ♥ and lots of caffeine</span><a href="#home">Back to top ↑</a></footer>
+
+<dialog id="dlg"><button class="icon close" type="button" aria-label="Close">✕</button><div id="dlg-body"></div></dialog>
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
