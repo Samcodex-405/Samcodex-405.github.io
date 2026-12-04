@@ -6,7 +6,7 @@ const tbtn = $('#theme');
 function label() { tbtn.setAttribute('aria-label', 'Switch to ' + (root.dataset.theme === 'dark' ? 'light' : 'dark') + ' mode'); }
 tbtn.onclick = () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  try { localStorage.setItem('yueren-theme', root.dataset.theme); } catch (e) {}
   label();
 };
 label();
@@ -37,3 +37,25 @@ PROJECTS.forEach(p => {
 $('.close').onclick = () => dlg.close();
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('#yr').textContent = new Date().getFullYear();
+
+// Contact form: sends through Formspree. Until a real form ID is set, it opens your email app instead.
+const form = $('#cform'), fs = $('#fstatus');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const d = new FormData(form);
+  if (form.action.includes('YOUR_FORM_ID')) {
+    location.href = 'mailto:shanizannmumbua@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + d.get('name')) +
+      '&body=' + encodeURIComponent(d.get('message') + '\n\n' + d.get('name') + ' (' + d.get('email') + ')');
+    fs.textContent = 'Opening your email app...';
+    return;
+  }
+  fs.textContent = 'Sending...';
+  try {
+    const r = await fetch(form.action, { method: 'POST', body: d, headers: { Accept: 'application/json' } });
+    if (!r.ok) throw new Error();
+    form.reset();
+    fs.textContent = 'Thank you! Your message was sent.';
+  } catch (err) {
+    fs.textContent = 'Sorry, that did not send. Please email me directly.';
+  }
+});
